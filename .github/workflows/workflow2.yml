@@ -4,10 +4,10 @@ jobs:
   hello:
     runs-on: ubuntu-latest
     steps:
-      -name: "welcome"
-      run: echo "welcome git"
+      - name: "welcome"
+        run: echo "welcome git"
   byy:
     runs-on: ubuntu-latest
     steps:
-      -name: "byyy"
-      run: echo "byy git"
+      - name: "byyy"
+        run: echo "byy git"
