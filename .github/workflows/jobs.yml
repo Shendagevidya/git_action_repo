@@ -1,16 +1,20 @@
 name : jobs test
-on: workflow_dispatch
+on: push
 jobs: 
 
   validate html:
     runs-on: ubuntu-latest
     steps:
+    - name: get-code
+      uses: actions/checkout@v4
     - name: validate
       runs: test -f index.html
-      
+
   validate js :
     runs-on: ubuntu-latest
     steps:
+    - name: get-code
+      uses: actions/checkout@v4
     - name : validate
       runs: test-f script.js
 
