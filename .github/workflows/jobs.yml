@@ -1,0 +1,16 @@
+name : jobs test
+on: workflow_dispatch
+jobs: 
+
+  validate html:
+    runs-on: ubuntu-latest
+    steps:
+    - name: validate
+      runs: test -f index.html
+      
+  validate js :
+    runs-on: ubuntu-latest
+    steps:
+    - name : validate
+      runs: test-f script.js
+
