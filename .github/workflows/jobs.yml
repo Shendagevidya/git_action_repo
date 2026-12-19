@@ -18,3 +18,15 @@ jobs:
     - name : validate
       run: test -f script.js
 
+  validate-code:
+    needs: [validate-html,validate-js]
+    runs-on: ubuntu-latest
+    steps:
+    - name : get-repo
+      uses : action/checkout@v4
+    - name: js code
+      run: node --check script.js
+    - name: html code
+      run: npx htmlhint index.html
+
+
