@@ -1,0 +1,13 @@
+name: woekflow2
+on: push
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      -name: "welcome"
+      run: echo "welcome git"
+  byy:
+    runs-on: ubuntu-latest
+    steps:
+      -name: "byyy"
+      run: echo "byy git"
