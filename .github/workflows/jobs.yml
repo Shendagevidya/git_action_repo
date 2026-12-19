@@ -2,19 +2,19 @@ name : jobs test
 on: push
 jobs: 
 
-  validate html:
+  validate-html:
     runs-on: ubuntu-latest
     steps:
     - name: get-code
       uses: actions/checkout@v4
     - name: validate
-      runs: test -f index.html
+      run: test -f index.html
 
-  validate js :
+  validate-js:
     runs-on: ubuntu-latest
     steps:
     - name: get-code
       uses: actions/checkout@v4
     - name : validate
-      runs: test-f script.js
+      run: test -f script.js
 
