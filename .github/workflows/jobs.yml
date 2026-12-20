@@ -1,10 +1,10 @@
 name : jobs test
-on: #push
-  workflow_run:
-    workflows: [workflow1]
-    types: 
-      - completed
-
+on: workflow_dispatch
+  # workflow_run:
+  #   workflows: [workflow1]
+  #   types: 
+  #     - completed
+      
 jobs: 
 
   validate-html:
