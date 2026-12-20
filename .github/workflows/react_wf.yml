@@ -7,12 +7,14 @@ jobs:
     steps:
       - name: checkout
         uses: actions/checkout@v4
+      - name: setup node
+        uses: actions/setup-node@v4
         with:
           node-version: 24
-          catche: npm
+          
       
       - name: install dependancy
-        run: npm ci
+        run: npm install
 
       - name: build react
         run: npm run build
