@@ -2,6 +2,9 @@ name : react workflow
 on: 
   push:
   pull_request:
+    # for specific branch
+    branches:
+      -new
 
 jobs:
   job1:
